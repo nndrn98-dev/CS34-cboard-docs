@@ -9,4 +9,4 @@
 1. Click your preferred log in option (i. e. Facebook, G-mail, etc.)
 2. Fill in your e-mail address, then, click continue.
 3. Enter your password.
-3. Click <b> Continue </b> to create your account.
+4. Click <b> Continue </b> to create your account.
