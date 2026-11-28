@@ -7,5 +7,6 @@
 5. Go to your e-mail to verify your e-mail address.
 ## Using existing email
 1. Click your preferred log in option (i. e. Facebook, G-mail, etc.)
-2. Fill in the necessary fields with your e-mail information.
+2. Fill in your e-mail address, then, click continue.
+3. Enter your password.
 3. Click <b> Continue </b> to create your account.
