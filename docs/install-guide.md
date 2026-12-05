@@ -7,3 +7,4 @@ CBoard application links can be found on the website Home page. To install, foll
 1. Click the download button for your operating system.
 2. Click the <b>Download</b> button on the application marketplace page.
 3. Open the app installer.
+4. Follow the install instructions.
