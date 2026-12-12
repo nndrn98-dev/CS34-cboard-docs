@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Documentation Hub</title>
+    <style>
+        :root {
+            --bg: #f8f9fa;
+            --text: #212529;
+            --card-bg: #ffffff;
+            --border: #e9ecef;
+            --accent: #0366d6;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            margin-bottom: 3rem;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 1.5rem;
+        }
+        h1 { font-size: 2.25rem; margin: 0 0 0.5rem 0; color: #1a1a1a; }
+        .subtitle { color: #6a737d; font-size: 1.1rem; margin: 0; }
+        
+        section { margin-bottom: 2.5rem; }
+        h2 { font-size: 1.5rem; color: #24292e; border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border-color: var(--accent);
+        }
+        .card h3 { margin: 0 0 0.5rem 0; color: var(--accent); font-size: 1.2rem; }
+        .card p { margin: 0; color: #586069; font-size: 0.95rem; }
+        
+        footer { margin-top: 4rem; text-align: center; color: #6a737d; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>CBoard Guide</h1>
+        <p class="subtitle">A comprehensive guide to using CBoard</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Getting Started</h2>
+            <div class="grid">
+                <a href="docs/install-guide.html" class="card">
+                    <h3>Installing CBoard</h3>
+                    <p>How to install CBoard on your system.</p>
+                </a>
+                <a href="docs/create-account.html" class="card">
+                    <h3>Creating an account</h3>
+                    <p>How to create your personal CBoard account.</p>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Features and Settings</h2>
+            <div class="grid">
+                <a href="docs/features.html" class="card">
+                    <h3>CBoard Features</h3>
+                    <p>Overview of the main features and capabilities of CBoard.</p>
+                </a>
+                <a href="docs/display-settings.html" class="card">
+                    <h3>Display Settings</h3>
+                    <p>Customization options for the display and layout of CBoard.</p>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Configuration</h2>
+            <div class="grid">
+                <a href="docs/display-settings.html" class="card">
+                    <h3>Changing display settings</h3>
+                    <p>How to modify the display settings of CBoard.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with GitHub Pages &bull; Technical Writing Course</p>
+    </footer>
+</div>
+
+</body>
+</html>
