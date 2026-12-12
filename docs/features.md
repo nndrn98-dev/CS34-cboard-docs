@@ -1,7 +1,9 @@
 # Features
 **Cboard** is a free Augmentative and Alternative Communication (AAC) application made for children and adults with speech-language impairments. The application has multiple features that assist communication through symbols and text-to-speech.
 
-**Note**: Select the lock icon on the right-hand side of the screen 3 times to unlock all settings.
+**Note**: Select the lock icon
+![Lock icon](/CS34-cboard-docs/assets/images/icons/lock-icon.png)
+on the right-hand side of the screen 3 times to unlock all settings.
 ## Language Support
 Cboard currently supports 33 languages. 
 
@@ -31,4 +33,6 @@ Scanning can also be enabled and customized by enabling automatic or manual scan
 
  To customize scanning, go to `Settings` > `System` > `Scanning`.  
 
- 
+You can also configure on-screen navigation guides for assisted nagivation.
+
+To configure navigation guides, go to `Settings` > `System` > `Navigation and Buttons`.
